@@ -11,7 +11,7 @@ npm run dev
 
 Open the local URL Vite prints. Use **Open sample company** to see a finished pack, or **New CMA** for a blank client. A blank client moves through particulars, actual accounts, facilities, assumptions, then review and export. A saved client reopens on the first unfinished step.
 
-The hosted copy is on GitHub Pages. Each browser keeps its own saved clients. Figures are not uploaded to a server.
+The hosted copy is at https://thebhaveshsharma.github.io/cma-report-software/. Each browser keeps its own saved clients. Figures are not uploaded to a server.
 
 ## What this version does
 
